@@ -1,5 +1,5 @@
 {
-  "minecraft_release": "26.4",
+  "minecraft_release": "26.4.1",
   "source": "multi-dataset",
   "sources": {
     "items": "mirror-item_definition",
